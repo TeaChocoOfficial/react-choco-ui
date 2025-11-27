@@ -6,6 +6,7 @@ export * from './components/template/fileManager/CFileItem';
 export * from './components/template/fileManager/CFileList';
 export * from './components/template/fileManager/CFileManager';
 export * from './components/template/fileManager/CFilesHeader';
+export * from './components/template/CCollapse';
 export * from './components/template/CSplit';
 
 import C from './components/index';

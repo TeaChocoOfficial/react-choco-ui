@@ -469,23 +469,23 @@ export namespace ChocoUi {
             ChocoShade: typeof ChocoShade;
         }
 
-        export type StyledProp<Ui extends ChocoUi.Ui> = StyleProp<Ui['Tag']> &
+        export type StyledProp<Ui extends ChocoUi.Ui<any>> = StyleProp<Ui['Tag']> &
             IntrinsicElement<Ui['Tag']> & {
                 theme: Theme;
                 chocoColor: ChocoColor;
                 ChocoShade: typeof ChocoShade;
             };
 
-        export type Render<Ui extends ChocoUi.Ui> = (
+        export type Render<Ui extends ChocoUi.Ui<any>> = (
             render?: (prop: RenderProp<Ui>) => React.ReactNode,
         ) => Styled<Ui>;
 
-        export type StyledFunc<Ui extends ChocoUi.Ui> = (
+        export type StyledFunc<Ui extends ChocoUi.Ui<any>> = (
             props: Ui['Props'] & { sz: number },
             styleProp: StyledProp<Ui>,
         ) => Style.CSS;
 
-        export type Styled<Ui extends ChocoUi.Ui> = (
+        export type Styled<Ui extends ChocoUi.Ui<any>> = (
             style?: Style.CSS | StyledFunc<Ui>,
         ) => Component<Ui>;
 
