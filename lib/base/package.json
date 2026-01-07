@@ -1,6 +1,6 @@
 {
     "name": "@teachoco-official/react-choco-base",
-    "version": "0.0.1-beta",
+    "version": "0.0.2-beta",
     "private": false,
     "description": "javascript npm library create by teachoco-official",
     "type": "module",
