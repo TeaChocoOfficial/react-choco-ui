@@ -1,5 +1,5 @@
 {
-    "name": "@teachoco-official/react-choco-base",
+    "name": "@teachoco-official/react-choco-custom",
     "version": "0.0.2-beta",
     "private": false,
     "description": "javascript npm library create by teachoco-official",
@@ -30,7 +30,6 @@
     },
     "peerDependencies": {
         "@jfvilas/react-file-manager": "^1.0.12",
-        "@teachoco-official/react-choco-base": "*",
         "allotment": "^1.20.4",
         "clsx": "^2.1.1",
         "csstype": "^3.1.3",

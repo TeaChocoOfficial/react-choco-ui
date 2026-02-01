@@ -1,8 +1,8 @@
 //-Path: "react-choco-ui/script/build.ts"
 import * as path from 'path';
 import * as fs from 'fs-extra';
-import { devlog, sourceDirs } from './data';
 import * as chokidar from 'chokidar';
+import { devlog, sourceDirs } from './data';
 
 const getLibDir = (...parts: string[]) =>
     path.join(__dirname, '..', 'lib', ...parts);

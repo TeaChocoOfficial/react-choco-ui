@@ -4,11 +4,11 @@
     "description": "",
     "main": "index.js",
     "scripts": {
+        "ins": "tsx script/install.ts",
         "lib": "tsx --watch script/lib.ts",
         "dev": "tsx --watch script/dev.ts",
         "devs": "tsx --watch script/devs.ts",
         "build": "tsx --watch script/build.ts",
-        "ins": "pnpm i --save && concurrently -n \"Libart,View\" -c \"#0000ff,#ffff00\" \"cd lib/ui && pnpm i --save\" \"cd view && pnpm i --save\"",
         "test": "echo \"Error: no test specified\" && exit 1"
     },
     "keywords": [],

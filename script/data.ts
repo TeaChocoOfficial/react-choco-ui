@@ -11,10 +11,10 @@ export type SourceDir = {
 export const devlog = false;
 
 export const sourceDirs: SourceDir[] = [
-    // {
-    //     lib: 'ui',
-    //     name: 'react-choco-ui',
-    // },
+    {
+        lib: 'ui',
+        name: 'react-choco-ui',
+    },
     {
         lib: 'base',
         libs: ['ui', 'dev', 'custom'],

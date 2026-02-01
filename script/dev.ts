@@ -37,6 +37,6 @@ const running = concurrently(
 );
 
 // จัดการผลลัพธ์
-// running.result
-//     .then(() => console.log('ทุกคำสั่งเสร็จสิ้นแล้ว!'))
-//     .catch((failures) => console.error('มีปัญหา:', failures));
+running.result
+    .then(() => console.log('ทุกคำสั่งเสร็จสิ้นแล้ว!'))
+    .catch((failures) => console.error('มีปัญหา:', failures));
